@@ -1,11 +1,10 @@
 # Privacy Risk Score Dashboard
 
-This project implements an automated privacy risk scoring system designed to surface risk exposure across organizational datasets. It calculates departmental risk scores based on the presence of 
-high-risk personal data fields and data retention violations, and generates an executive-level dashboard to support privacy governance and compliance oversight.
+A Python practice project that scores privacy risk across sample department datasets. It flags high-risk personal data fields and records kept past a retention limit, gives each department a Low, Moderate or High score, and writes the results to an HTML dashboard.
 
 ## Objectives
 
-- Enable leadership to visualize privacy risk exposure across internal datasets.
+- Show privacy risk exposure across datasets at a glance.
 - Quantify risk scores based on GDPR-aligned indicators (e.g., sensitive personal data, expired retention periods).
 - Provide a simple, scalable reporting mechanism that supports Privacy by Design initiatives.
 
